@@ -1,0 +1,25 @@
+#date {
+    height: 30px;
+    width: 200px;
+    color:rgba(113, 0, 59, 0.605);
+    border: 2px solid rgba(225, 92, 165, 0.605);
+    border-radius: 5px;
+    background-color:rgb(199, 199, 242)
+}
+#amount {
+    height: 30px;
+    width: 200px;
+    color:rgba(3, 87, 19, 0.605);
+    border: 2px solid rgba(232, 227, 173, 0.605);
+    border-radius: 5px;
+    background-color:rgb(237, 167, 185)
+
+}
+#category {
+    height: 30px;
+    width: 250px;
+    color:rgba(18, 3, 60, 0.605);
+    /* border: 2c0i solid rgba(71, 60, 66, 0.605); */
+    border-radius: 5px;
+    background-color:rgb(245, 229, 92)
+}
